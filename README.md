@@ -31,7 +31,7 @@ I do get very worked up when im tired,
 
 I have diagnosed depression and possible anxiety, I do get upset often so i do use the iwc tag a lot. 
 Aswell as this, my mood is significantly worse when I am tired.
-I get very quiet randomly sometimes, it is not anything to do with you, so dont think it was ur fault
+I get very quiet randomly sometimes, it is not anything to do with you, so dont think it was your fault
 
 I overthink a lot
 

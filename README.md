@@ -36,11 +36,13 @@ I get very quiet randomly sometimes, it is not anything to do with you, so dont 
 I overthink a lot
 
 Asleep in pt usually means im afk or extremely busy atm
+
+Also feel free to take inspo from my ponies, please dont copy fully tho!!
  
 
 </details>
 
 
-<img width="216" height="197" alt="le board" src="https://github.com/user-attachments/assets/55b06281-2cdd-47c7-acff-9e1270c81d82" />
+<img width="315" height="279" alt="image" src="https://github.com/user-attachments/assets/0a116704-78d5-43df-8975-42c4f67a34ba" />
 
 
